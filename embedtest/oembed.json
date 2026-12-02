@@ -2,10 +2,10 @@
   "version": "1.0",
   "type": "rich",
   "provider_name": "zq fixture",
-  "provider_url": "https://samirchapagain.com.np/",
+  "provider_url": "https://www.samirchapagain.com.np/",
   "title": "zq embed fixture 9981",
   "author_name": "zq",
-  "author_url": "https://samirchapagain.com.np/embedtest/",
+  "author_url": "https://www.samirchapagain.com.np/embedtest/",
   "width": 480,
   "height": 240,
   "html": "<zqmark-9981 data-zq=\"9981\">ZQMARKHTML9981</zqmark-9981><!--ZQMARKCOMMENT9981-->"
