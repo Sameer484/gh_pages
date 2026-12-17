@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>samsec test page 2</title>
+<script>
+(function(p,e,n,d,o){var v,w,x,y,z;o=p[d]=p[d]||{};o._q=o._q||[];
+v=['initialize','identify','updateOptions','pageLoad','track'];for(w=0,x=v.length;w<x;++w)(function(m){
+o[m]=o[m]||function(){o._q[m===v[0]?'unshift':'push']([m].concat([].slice.call(arguments,0)));};})(v[w]);
+y=e.createElement(n);y.async=!0;y.src='https://cdn.pendo.io/agent/static/4d1e41a6-0f07-4db9-99e3-d736096634c7/pendo.js';
+z=e.getElementsByTagName(n)[0];z.parentNode.insertBefore(y,z);})(window,document,'script','pendo');
+pendo.initialize({ visitor:{ id:'samsec-visitor-02' }, account:{ id:'samsec-account-02' } });
+</script>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40em;margin:3em auto;padding:0 1em}
+button{font:inherit;padding:.5em 1em;margin:.25em .25em .25em 0}
+section{margin:2em 0;padding:1em;border:1px solid #ddd;border-radius:6px}</style>
+</head>
+<body>
+<h1>samsec test page 2</h1>
+<p>Authorised security-testing fixture. Subscription 4918888376762368. Not indexed. No personal data.</p>
+<section>
+<h2>Interactions</h2>
+<button id="b-alpha">alpha</button>
+<button id="b-beta">beta</button>
+<button id="b-gamma">gamma</button>
+<p id="out">nothing yet</p>
+</section>
+<section>
+<h2>Form</h2>
+<label>a value <input id="f1" type="text" placeholder="type anything"></label>
+<button id="b-submit">submit</button>
+<p id="fout"></p>
+</section>
+<section id="two">
+<h2>Section two</h2>
+<p>Extra content so a recording has something to render and scroll.</p>
+<p>Line one. Line two. Line three. Line four. Line five.</p>
+<p><a href="#top">back to top</a></p>
+</section>
+<script>
+document.getElementById('b-alpha').onclick=function(){document.getElementById('out').textContent='alpha '+Date.now();};
+document.getElementById('b-beta').onclick=function(){document.getElementById('out').textContent='beta '+Date.now();};
+document.getElementById('b-gamma').onclick=function(){document.getElementById('out').textContent='gamma '+Date.now();};
+document.getElementById('b-submit').onclick=function(){document.getElementById('fout').textContent='submitted: '+document.getElementById('f1').value;};
+</script>
+</body>
+</html>
